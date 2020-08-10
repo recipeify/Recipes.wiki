@@ -259,7 +259,7 @@ GET /preferences
 Example usage:
 
 ```json
-https://recipeify.com/users/preferences
+https://recipeify.com/api/users/preferences
 ```
 
 ### Success response
@@ -292,7 +292,7 @@ POST /preferences
 Example usage:
 
 ```json
-https://recipeify.com/users/preferences
+https://recipeify.com/api/users/preferences
 ```
 
 ### Success response
@@ -335,7 +335,7 @@ GET /get_recipes
 Example usage:
 
 ```json
-https://recipeify.com/users/get_recipes
+https://recipeify.com/api/users/get_recipes
 ```
 
 ### Success response
@@ -368,7 +368,7 @@ GET /get_recipes_ids
 Example usage:
 
 ```json
-https://recipeify.com/users/get_recipes_ids
+https://recipeify.com/api/users/get_recipes_ids
 ```
 
 ### Success response
@@ -408,7 +408,7 @@ POST /add_recipes
 Example usage:
 
 ```json
-https://recipeify.com/users/add_recipes
+https://recipeify.com/api/users/add_recipes
 ```
 
 ### Success response example
@@ -447,7 +447,7 @@ POST /remove_recipes
 Example usage:
 
 ```json
-https://recipeify.com/users/remove_recipes
+https://recipeify.com/api/users/remove_recipes
 ```
 
 ### Success response example
@@ -485,7 +485,7 @@ POST /recipes_viewed
 Example usage:
 
 ```json
-https://recipeify.com/users/recipes_viewed
+https://recipeify.com/api/users/recipes_viewed
 ```
 
 ### Success response example
@@ -523,7 +523,7 @@ POST /recently_viewed
 Example usage:
 
 ```json
-https://recipeify.com/users/recently_viewed
+https://recipeify.com/api/users/recently_viewed
 ```
 
 ### Success response example
