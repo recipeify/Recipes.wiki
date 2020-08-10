@@ -4,20 +4,29 @@
 Recipeify - Your intelligent and personalized recipe one-stop-shop, allowing you to find your next cooked meal quicker
 
  - [explore\explore.js](#explore\explore.js)
-   - [](#)
+   - [Explore](#Explore)
  - [recommend.js](#recommend.js)
-   - [](#)
+   - [Personal](#Personal)
+   - [Popular](#Popular)
  - [search.js](#search.js)
-   - [](#)
+   - [Recipes](#Recipes)
+   - [Ids](#Ids)
  - [users\users.js](#users\users.js)
-   - [](#)
+   - [Get Preferences](#GetPreferences)
+   - [Edit Preferences](#EditPreferences)
+   - [Get Recipes](#GetRecipes)
+   - [Get Recipes Ids](#GetRecipesIds)
+   - [Add Recipes](#AddRecipes)
+   - [Remove Recipes](#RemoveRecipes)
+   - [Recipes Viewed](#RecipesViewed)
+   - [Recently Viewed](#RecentlyViewed)
 
 ___
 
 
 # <a name='explore\explore.js'></a> explore\explore.js
 
-## Explore
+## <a name='Explore'></a> Explore
 [Back to top](#top)
 
 <p>Explore returns boxes with recipes ideas based on the time of day, time of year and more.</p>
@@ -75,7 +84,7 @@ HTTP/1.1 200 OK
 
 # <a name='recommend.js'></a> recommend.js
 
-## Personal
+## <a name='Personal'></a> Personal
 [Back to top](#top)
 
 <p>Request for personal recommendation page</p> <p>Authentication needed</p>
@@ -114,7 +123,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>403 forbidden</p> |
 
-## Popular
+## <a name='Popular'></a> Popular
 [Back to top](#top)
 
 <p>Request for popular recommendation page - returns trending recipes.</p>
@@ -145,9 +154,9 @@ HTTP/1.1 200 OK
 {id: "tasty-5752", title: "3-Hour Pizza Recipe by Tasty",…}
 ```
 
-# <a name='Search'></a> Search
+# <a name='search.js'></a> search.js
 
-## Recipes
+## <a name='Recipes'></a> Recipes
 [Back to top](#top)
 
 <p>Search for recipes.</p>
@@ -196,8 +205,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
-
-## Ids
+## <a name='Ids'></a> Ids
 [Back to top](#top)
 
 <p>Search for recipes by ids.</p>
@@ -238,7 +246,7 @@ HTTP/1.1 200 OK
 
 # <a name='users.js'></a> users.js
 
-## Get Preferences
+## <a name='GetPreferences'></a> Get Preferences
 [Back to top](#top)
 
 <p>Request for users preferences.</p> <p>Authentication needed</p>
@@ -264,7 +272,7 @@ https://recipeify.com/users/preferences
 | diet | `Object[]` | <p>List of dietary preferences.</p> |
 
 
-## Edit Preferences
+## <a name='EditPreferences'></a> Edit Preferences
 [Back to top](#top)
 
 <p>Edit the users preferences.</p> <p>Authentication needed</p>
@@ -314,7 +322,7 @@ HTTP/1.1 200 OK
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
 
-## Get Recipes
+## <a name='GetRecipes'></a> Get Recipes
 [Back to top](#top)
 
 <p>Get users saved recipes.</p> <p>Authentication needed</p>
@@ -347,7 +355,7 @@ HTTP/1.1 200 OK
 {items: [{id: "budgetbytes-13214", title: "Broccoli Fettuccine Alfredo",…}]}
 ```
 
-## Get Recipes Ids
+## <a name='GetRecipesIds'></a> Get Recipes Ids
 [Back to top](#top)
 
 <p>Get users saved recipes.</p> <p>Authentication needed</p>
@@ -381,7 +389,7 @@ HTTP/1.1 200 OK
 ```
 
 
-## Add Recipes
+## <a name='AddRecipes'></a> Add Recipes
 [Back to top](#top)
 
 <p>Add recipes to users saved recipes.</p> <p>Authentication needed</p>
@@ -420,7 +428,7 @@ HTTP/1.1 200 OK
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
 
-## Remove Recipes
+## <a name='RemoveRecipes'></a> Remove Recipes
 [Back to top](#top)
 
 <p>Remove recipes from users saved recipes.</p> <p>Authentication needed</p>
@@ -458,7 +466,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
-## Recipes Viewed
+## <a name='RecipesViewed'></a> Recipes Viewed
 [Back to top](#top)
 
 <p>Add recipes to recently viewed list.</p> <p>Authentication needed</p>
@@ -496,7 +504,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
-## Recently Viewed
+## <a name='RecentlyViewed'></a> Recently Viewed
 [Back to top](#top)
 
 <p>Add recipes to recently viewed list.</p> <p>Authentication needed</p>
