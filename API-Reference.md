@@ -4,16 +4,20 @@
 Recipeify - Your intelligent and personalized recipe one-stop-shop, allowing you to find your next cooked meal quicker
 
  - [explore\explore.js](#explore\explore.js)
+   - [](#)
  - [recommend.js](#recommend.js)
+   - [](#)
  - [search.js](#search.js)
+   - [](#)
  - [users\users.js](#users\users.js)
+   - [](#)
 
 ___
 
 
 # <a name='explore\explore.js'></a> explore\explore.js
 
-## <a name='Explore'></a> 
+## Explore
 [Back to top](#top)
 
 <p>Explore returns boxes with recipes ideas based on the time of day, time of year and more.</p>
@@ -71,7 +75,7 @@ HTTP/1.1 200 OK
 
 # <a name='recommend.js'></a> recommend.js
 
-## <a name='Personal'></a> 
+## Personal
 [Back to top](#top)
 
 <p>Request for personal recommendation page</p> <p>Authentication needed</p>
@@ -110,7 +114,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>403 forbidden</p> |
 
-## <a name='Popular'></a> 
+## Popular
 [Back to top](#top)
 
 <p>Request for popular recommendation page - returns trending recipes.</p>
@@ -143,7 +147,7 @@ HTTP/1.1 200 OK
 
 # <a name='Search'></a> Search
 
-## <a name='Recipes'></a> 
+## Recipes
 [Back to top](#top)
 
 <p>Search for recipes.</p>
@@ -193,9 +197,7 @@ HTTP/1.1 200 OK
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
 
-# <a name='search.js'></a> search.js
-
-## <a name='Ids'></a> 
+## Ids
 [Back to top](#top)
 
 <p>Search for recipes by ids.</p>
@@ -236,7 +238,7 @@ HTTP/1.1 200 OK
 
 # <a name='users.js'></a> users.js
 
-## <a name='Get Preferences'></a> 
+## Get Preferences
 [Back to top](#top)
 
 <p>Request for users preferences.</p> <p>Authentication needed</p>
@@ -262,7 +264,7 @@ https://recipeify.com/users/preferences
 | diet | `Object[]` | <p>List of dietary preferences.</p> |
 
 
-## <a name='Edit Preferences'></a> 
+## Edit Preferences
 [Back to top](#top)
 
 <p>Edit the users preferences.</p> <p>Authentication needed</p>
@@ -312,7 +314,7 @@ HTTP/1.1 200 OK
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
 
-## <a name='Get Recipes'></a> 
+## Get Recipes
 [Back to top](#top)
 
 <p>Get users saved recipes.</p> <p>Authentication needed</p>
@@ -345,7 +347,7 @@ HTTP/1.1 200 OK
 {items: [{id: "budgetbytes-13214", title: "Broccoli Fettuccine Alfredo",…}]}
 ```
 
-## <a name='Get Recipes Ids'></a> 
+## Get Recipes Ids
 [Back to top](#top)
 
 <p>Get users saved recipes.</p> <p>Authentication needed</p>
@@ -379,7 +381,7 @@ HTTP/1.1 200 OK
 ```
 
 
-## <a name='Add Recipes'></a> 
+## Add Recipes
 [Back to top](#top)
 
 <p>Add recipes to users saved recipes.</p> <p>Authentication needed</p>
@@ -418,7 +420,7 @@ HTTP/1.1 200 OK
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
 
-## <a name='Remove Recipes'></a> 
+## Remove Recipes
 [Back to top](#top)
 
 <p>Remove recipes from users saved recipes.</p> <p>Authentication needed</p>
@@ -456,7 +458,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
-## <a name='Recipes Viewed'></a> 
+## Recipes Viewed
 [Back to top](#top)
 
 <p>Add recipes to recently viewed list.</p> <p>Authentication needed</p>
@@ -494,7 +496,7 @@ HTTP/1.1 200 OK
 |----------|------------|---------------------------------------|
 | HTTP/1.1 |  | <p>400 Bad Request</p> |
 
-## <a name='Recently Viewed'></a> 
+## Recently Viewed
 [Back to top](#top)
 
 <p>Add recipes to recently viewed list.</p> <p>Authentication needed</p>
